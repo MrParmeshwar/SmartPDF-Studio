@@ -1,0 +1,31 @@
+QWidget {font: 10pt "Segoe UI"; color:#20304a;background:#fafbfe}
+QWidget#header, #header QLabel {background:#152c47;color:#e3ecff}
+#header QLabel {padding-right:18px}
+QPushButton {padding:7px 12px;border:1px solid #d8e0ec;background:white;border-radius:6px;font-weight:600}
+QPushButton:hover {background:#e4ecff}
+QPushButton:checked,QPushButton#primary {background:#b94409;color:white;border-color:#b94409}
+QPushButton:disabled, QPushButton#primary:disabled {background:#edf1f7;color:#8290a5;border-color:#dce3ed}
+QScrollArea, QScrollArea > QWidget > QWidget {background:#dce3ed;border:none}
+QLabel#paper {padding:0;color:#465770;background:white}
+QListWidget {border:none;background:#f3f6fc;padding:4px}
+QListWidget::item:selected {background:#d6e4ff;color:#153988;border-radius:6px}
+QLineEdit, QSpinBox, QComboBox, QPlainTextEdit {background:white;padding:6px;border-radius:5px;border:1px solid #c4cede;selection-background-color:#b94409;selection-color:white}
+QStatusBar {padding:4px}
+QProgressBar::chunk {background:#1b927c}
+
+#ribbon, #category, QToolButton {background:white}
+#category {font: 8pt 'Segoe UI';color:#5d7087}
+#divider {color:#dce2e9; margin:3px 4px;max-width:1px;background:#dce2e9}
+QToolButton {border:1px solid transparent;border-radius:5px;padding:5px 7px;color:#18344e;font: 9pt 'Segoe UI';min-width:45px}
+QToolButton:hover {background:#e6effa}
+QToolButton:checked {background:#fff0e2;border-color:#ed9559;color:#993000}
+QToolButton:disabled {color:#778496}
+#hint {background:#eaf2fe;padding:6px 18px;color:#284b76;font:9pt 'Segoe UI'}
+#replacement {font: 13pt 'Segoe UI';border:2px solid #2f6ec6;padding:8px}
+#proof {background:white;border:1px solid #cdd9e6}
+
+QTabBar::tab {background:#edf2f8;padding:7px 14px;color:#304868;border:0}
+QTabBar::tab:selected {background:white;color:#ad400d;border-bottom:3px solid #ed6927;font-weight:600}
+QTabBar::tab:hover {background:#fff2e7}
+QTabWidget::pane {border:0;background:white}
+QWidget#inline {background:#e9f2ff;border:1px solid #2372cf}

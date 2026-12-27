@@ -1,0 +1,66 @@
+SmartPDF Studio 3.0.2
+Built By Parmeshwar Kanhere
+
+INSTALL
+Run SmartPDFStudio-Office-3.0.2.exe on Windows x64 after IT approval.
+This unsigned per-user build includes Python. For OCR, install Tesseract 5
+with English data separately. Put it on PATH or set TESSERACT_CMD to its exe.
+The standard per-user and Program Files Tesseract-OCR folders are detected.
+Use License in the header for terms. Read OFFICE.md before deploying.
+Uninstall via Start > SmartPDF Studio > Uninstall SmartPDF Studio.
+
+SAVE
+Save or Ctrl+S writes changes to the current PDF. Save As or Ctrl+Shift+S
+creates a new copy. Use Save As before editing an original you want to preserve.
+Open multiple PDFs with Ctrl+O or drop them onto the window. Ctrl+W closes a tab.
+An asterisk marks unsaved changes. Ctrl+Z undoes and Ctrl+Y redoes.
+Recovery copies of applied changes are written every 20 seconds. After an
+interruption, accept the recovery prompt and use Save As to keep the recovered PDF.
+Apply pending inline changes before switching tabs or pages.
+
+PAGE MARKINGS
+Pages > Header & Footer adds left, center and right slots. Use {page}, {total}
+or {date}. Pages > Numbers adds independent numbering.
+Remove > Remove Header, Remove Footer, Remove Page Numbers or Remove Watermark.
+Select Current page, Custom pages (for example 1-3,5,7-9), or All pages.
+Removal affects every matching Studio 3 mark of that type on the selected pages.
+For older PDFs, select Review existing text near the page edge and choose the
+specific rows. Review the result, undo if necessary and press Save.
+Image-only headers cannot be identified automatically.
+
+HOME AND EDIT
+Edit Text opens a preview. Inline lets you type directly on a selected text span.
+Press Enter to apply or Esc to cancel. Style opens the detailed preview.
+Replace matches case within individual spans. Review matching rows before applying.
+Text does not automatically reflow across lines. Keep adjacent text in the field.
+Missing font glyphs may require a substitute. Check dates and prices carefully.
+Ctrl+F searches text. Press Enter to go to the next match.
+Edit > Add Image lets you drag a rectangle. Edit Image lets you click a raster
+image to resize, replace or remove it. Full-page scan backgrounds are protected.
+Separate image placements on a scan can be edited. Images baked into the scan
+itself cannot be separated automatically. Fill Form edits interactive PDF fields.
+Use Add Text on flat forms. Watermark adds translucent text to selected pages.
+
+ORGANIZE AND REVIEW
+Organize rotates, duplicates, inserts, deletes and reorders pages. Reorder expects
+a full list such as 3,1-2. Pages includes Merge and Split.
+Review lets you drag a highlight, underline or freehand stroke, or click to place
+a comment or text stamp. Compare reports text changes by page and flags visual
+differences on pages whose extracted text matches.
+
+CONVERT
+Run OCR on scans, open the searchable copy and click recognized words to correct
+them on white paper. Confirm numbers visually. OCR cannot recover the original font.
+Word exports editable text and basic styling. Excel exports detected tables or
+word rows on one sheet per page. Run OCR first for scans. Review layouts and cells.
+Compression can be lossless or use JPEG downsampling. Gains vary by file.
+
+PROTECT AND SIGN
+Password creates a new AES-256 protected PDF. Keep the password separately.
+Redact lets you drag a rectangle and export a new flattened, image-only PDF.
+Each export permanently blacks out the selected rectangle and removes text layers,
+forms and signatures from all pages. Inspect every page before sharing.
+Sign accepts your own PFX/P12 certificate with its private key. It creates a
+digitally signed copy with no visible stamp. Validate checks saved unencrypted
+PDFs offline. Trust depends on local certificates. No live revocation check.
+Editing a signed file can invalidate its signatures. Keep the signed original.

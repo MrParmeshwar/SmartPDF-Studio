@@ -1,0 +1,12 @@
+SmartPDF Studio 3.0.2
+Built By Parmeshwar Kanhere with OpenAI Codex
+Copyright (c) 2026 Parmeshwar Kanhere, to the extent of rights held.
+Free software under GNU AGPL version 3 only. You may use, study, change and
+redistribute this program under that license. Provided WITHOUT WARRANTY.
+See LICENSE for the complete terms. The office installation includes the
+application source in SmartPDF-source.zip beside the version folder.
+Third-party packages retain their licenses. See THIRD-PARTY.md and notices.
+PyMuPDF uses the AGPL option. Qt for Python uses the LGPL option where
+available. You may replace compatible Qt libraries and debug modifications.
+PDF files processed by the application remain under their respective owners'
+rights. This project is independent of OpenAI and GeeksforGeeks.

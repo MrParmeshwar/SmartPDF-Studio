@@ -1,0 +1,35 @@
+Source test run | Windows | Python 3.12.10
+Version 3.0.2, installed Tesseract, fictional fixtures.
+The signing dependency issued a DSA deprecation warning on stderr.
+Additional source UI check passed for the License dialog.
+PySide6-Essentials 6.12.1
+PyMuPDF 1.27.2.3
+pytesseract 0.3.13
+Pillow 12.3.0
+pyHanko 0.38.2
+python-docx 1.2.0
+openpyxl 3.1.5
+
+test_edit (test_studio.Tests.test_edit) ... ok
+test_edit_workflow (test_studio.Tests.test_edit_workflow) ... ok
+test_headers_and_numbers (test_studio.Tests.test_headers_and_numbers) ... ok
+test_ocr (test_studio.Tests.test_ocr) ... ok
+test_operations (test_studio.Tests.test_operations) ... ok
+test_preserve_numeric (test_studio.Tests.test_preserve_numeric) ... ok
+test_split_each_and_merge_order (test_studio.Tests.test_split_each_and_merge_order) ... ok
+test_subset_and_multiline (test_studio.Tests.test_subset_and_multiline) ... ok
+test_viewer (test_studio.Tests.test_viewer) ... ok
+test_certificate (test_office.OfficeTests.test_certificate) ... ok
+test_documents (test_office.OfficeTests.test_documents) ... ok
+test_exports (test_office.OfficeTests.test_exports) ... ok
+test_graphics (test_office.OfficeTests.test_graphics) ... ok
+test_layered_pictures (test_office.OfficeTests.test_layered_pictures) ... ok
+test_manage (test_office.OfficeTests.test_manage) ... ok
+test_removal (test_office.OfficeTests.test_removal) ... ok
+test_native_operations (test_pictures.PictureChecks.test_native_operations) ... ok
+test_scanned_operations (test_pictures.PictureChecks.test_scanned_operations) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 13.786s
+
+OK
